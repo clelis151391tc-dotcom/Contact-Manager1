@@ -65,9 +65,9 @@ st.divider()
 # --- Tabs ---
 tab1, tab2, tab3 = st.tabs(["📋 Contact List", "➕ Add Contact", "✏️ Edit / Delete"])
 
-# ==========================================
+
 # TAB 1: SEARCHABLE CONTACT LIST & BAR CHART
-# ==========================================
+
 with tab1:
     search = st.text_input("Search contacts (name, phone, email, or group)")
     group_filter = st.selectbox("Filter by group", ["All"] + GROUPS)
@@ -101,9 +101,9 @@ with tab1:
         group_counts = df["Group"].value_counts()
         st.bar_chart(group_counts)
 
-# ==========================================
+
 # TAB 2: ADD A NEW CONTACT
-# ==========================================
+
 with tab2:
     st.subheader("Add New Contact")
 
@@ -139,9 +139,9 @@ with tab2:
                 st.session_state.message = f"Added {name} to {group}."
                 st.rerun()
 
-# ==========================================
+
 # TAB 3: EDIT OR DELETE A CONTACT
-# ==========================================
+
 with tab3:
     st.subheader("Edit or Delete Contact")
 
